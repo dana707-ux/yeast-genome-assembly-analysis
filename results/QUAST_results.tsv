@@ -1,0 +1,66 @@
+Assembly	Scerevisiae-INSC1019_hifiasm_30x_fa	Scerevisiae-INSC1019_flye_30x_fa
+# contigs (>= 0 bp)	19	26
+# contigs (>= 1000 bp)	19	26
+# contigs (>= 5000 bp)	19	26
+# contigs (>= 10000 bp)	19	25
+# contigs (>= 25000 bp)	14	19
+# contigs (>= 50000 bp)	12	18
+Total length (>= 0 bp)	9325826	12237056
+Total length (>= 1000 bp)	9325826	12237056
+Total length (>= 5000 bp)	9325826	12237056
+Total length (>= 10000 bp)	9325826	12227734
+Total length (>= 25000 bp)	9252666	12143449
+Total length (>= 50000 bp)	9184713	12112237
+# contigs	19	26
+Largest contig	1795653	1438238
+Total length	9325826	12237056
+Reference length	12071326	12071326
+GC (%)	38.07	38.18
+Reference GC (%)	38.30	38.30
+N50	956944	929061
+NG50	746623	929061
+N90	477748	429765
+NG90	-	429765
+auN	990334.7	844863.2
+auNG	765093.1	856462.5
+L50	4	6
+LG50	6	6
+L90	10	14
+LG90	-	14
+# total reads	45000	45000
+# left	0	0
+# right	0	0
+Mapped (%)	140.8	110.14
+Reference mapped (%)	110.66	110.66
+Properly paired (%)	0.0	0.0
+Reference properly paired (%)	0.0	0.0
+Avg. coverage depth	49	35
+Reference avg. coverage depth	36	36
+Coverage >= 1x (%)	100.0	100.0
+Reference coverage >= 1x (%)	99.97	99.97
+# misassemblies	23	38
+# misassembled contigs	10	12
+Misassembled contigs length	6695194	9399201
+# local misassemblies	4	7
+# scaffold gap ext. mis.	0	0
+# scaffold gap loc. mis.	0	0
+# unaligned mis. contigs	0	0
+# unaligned contigs	3 + 8 part	0 + 8 part
+Unaligned length	150045	92782
+Genome fraction (%)	75.083	99.588
+Duplication ratio	1.029	1.067
+# N's per 100 kbp	0.00	0.00
+# mismatches per 100 kbp	49.83	137.74
+# indels per 100 kbp	6.41	11.61
+Largest alignment	790254	787267
+Total aligned length	9164662	12128269
+NA50	546956	516248
+NGA50	468868	516248
+NA90	190049	189723
+NGA90	-	196978
+auNA	525191.1	475572.0
+auNGA	405741.7	482101.2
+LA50	7	10
+LGA50	10	10
+LA90	17	25
+LGA90	-	24
